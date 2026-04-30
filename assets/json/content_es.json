@@ -123,7 +123,7 @@
         "description": "Experimento de juego top-down desarrollado en JavaScript, con generación procedural, IA básica basada en estados y control combinado por teclado y mouse.",
         "technologies": ["JavaScript", "HTML5 Canvas"],
         "features": ["Experimentos", "Juegos web", "Lógica"],
-        "demo_url": "https://mazescape.netlify.app/",
+        "demo_url": "https://maze-demo.pages.dev/",
         "image": "assets/img/mazescp.png"
       }
     ],
