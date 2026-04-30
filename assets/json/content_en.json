@@ -75,7 +75,7 @@
         "description": "Web system to organize daily work for businesses and entrepreneurs. Allows managing jobs, clients, users, appointments and much more from one place.",
         "technologies": ["PHP", "MySQL", "JavaScript", "SPA"],
         "features": ["Web systems", "Business", "Personal project"],
-        "demo_url": "https://omniaunodemo.netlify.app/login.html",
+        "demo_url": "https://omniauno-demo-front.pages.dev/",
         "image": "assets/img/omniademo.png"
       },
       {
@@ -111,7 +111,7 @@
         "description": "2D game experiment developed in vanilla JavaScript, with sprite animation, collisions, parallax and controls adapted for keyboard and touch screen.",
         "technologies": ["JavaScript", "HTML5 Canvas"],
         "features": ["Experiments", "Web games", "Canvas"],
-        "demo_url": "https://cookie-slayer.netlify.app/",
+        "demo_url": "https://cookie-slayer.pages.dev/",
         "image": "assets/img/cookiesly.png"
       },
       {
